@@ -1,0 +1,5 @@
+build/
+build_*/
+.deps/
+chord_extrc_src/externals/
+.DS_Store
